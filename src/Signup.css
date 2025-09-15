@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.signup-page {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Fresh teal + purple gradient */
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+}
+
+.signup-card {
+  width: 400px;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signup-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+}
+
+.signup-card h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #6a1b9a; /* deep purple */
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+  font-size: 15px;
+}
+
+.signup-form input:focus {
+  border-color: #6a1b9a;
+  box-shadow: 0 0 6px rgba(106, 27, 154, 0.25);
+}
+
+.signup-form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  background: linear-gradient(90deg, #43cea2, #185a9d); /* teal to blue */
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.signup-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(24, 90, 157, 0.3);
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #185a9d; /* dark blue */
+}

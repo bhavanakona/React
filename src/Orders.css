@@ -1,0 +1,108 @@
+/* Container and Page */
+.orders-container {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(145deg, #fff6f9, #ffe6e6); /* soft pink gradient */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  overflow-y: auto;
+}
+
+/* Page title */
+.orders-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #4b0082; /* dark purple for title */
+  font-size: 36px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* No orders message */
+.no-orders {
+  text-align: center;
+  margin-top: 50px;
+  color: #800080; /* purple */
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* Order card */
+.order-card {
+  background: linear-gradient(145deg, #fff6f9, #ffe6e6); /* match page background */
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  padding: 25px;
+  width: 420px;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.order-card.hovered {
+  transform: scale(1.03);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Headings inside order card */
+.order-number {
+  margin-bottom: 15px;
+  color: #4b0082; /* dark purple */
+  font-size: 24px;
+  border-bottom: 2px solid #4b0082;
+  padding-bottom: 5px;
+}
+
+.order-date {
+  color: #6b4226;
+  font-weight: 500;
+}
+
+.order-total {
+  color: #e8590c;
+  font-weight: 600;
+}
+
+.button-discount {
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+.coupon-discount {
+  color: #38b000;
+  font-weight: 600;
+}
+
+.total-paid {
+  color: #3b49df;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* Item list */
+.items-list {
+  margin-top: 10px;
+}
+
+.item-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 5px 0;
+  border-bottom: 1px solid #ffd6d6;
+}
+
+.item-image {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.item-name {
+  color: #4b0082; /* dark purple */
+  font-weight: 500;
+}

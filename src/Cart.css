@@ -1,0 +1,247 @@
+/* General Fonts */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.cart-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Layout */
+.cart-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap; /* responsive wrap */
+}
+
+/* Left: Cart items */
+.cart-left {
+  flex: 2;
+  max-width: 350px; /* Reduced width */
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cart-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.item-image {
+  width: 60px; /* smaller image */
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.item-details p {
+  margin: 0 0 5px 0;
+  font-weight: 500;
+}
+
+.item-buttons button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.item-buttons button:hover {
+  transform: scale(1.05);
+}
+
+.item-buttons .remove-btn {
+  background-color: #ff6b6b;
+  color: #fff;
+}
+
+.item-buttons button:not(.remove-btn) {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+/* Right: Payment */
+.cart-right {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Discount Buttons */
+.discount-btn {
+  background-color: #ff9800;
+  color: #fff;
+  margin-right: 10px; /* spacing between buttons */
+  margin-bottom: 10px; /* spacing below */
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.discount-btn:hover {
+  background-color: #e68a00;
+  transform: scale(1.05);
+}
+
+/* Other Buttons */
+.apply-btn, .checkout-btn, .purchase-btn, .clear-btn, .qr-btn, .card-btn {
+  padding: 10px 15px;
+  margin: 5px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.apply-btn {
+  background-color: #03a9f4;
+  color: #fff;
+}
+
+.apply-btn:hover {
+  background-color: #0288d1;
+  transform: scale(1.05);
+}
+
+.checkout-btn {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.checkout-btn:hover {
+  background-color: #45a049;
+  transform: scale(0.75);
+}
+
+.purchase-btn {
+  background-color: #673ab7;
+  color: #fff;
+}
+
+.purchase-btn:hover {
+  background-color: #5e35b1;
+  transform: scale(0.75);
+}
+
+.clear-btn {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.clear-btn:hover {
+  background-color: #d32f2f;
+  transform: scale(0.75);
+}
+
+.qr-btn, .card-btn {
+  background-color: #ff5722;
+  color: #fff;
+  margin-right: 5px;
+}
+
+.qr-btn:hover, .card-btn:hover {
+  background-color: #e64a19;
+  transform: scale(1.05);
+}
+
+/* Discount & Coupon Info */
+.discount-info {
+  background-color: #fff3cd;
+  border: 1px solid #ffeeba;
+  color: #856404;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+/* Coupon & Email */
+.coupon-container, .customer-email, .payment-method {
+  margin: 10px 0;
+}
+
+.coupon-container input, .customer-email input {
+  width: calc(100% - 120px);
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+/* QR & Card */
+.qr-code, .card-info {
+  margin: 15px 0;
+  text-align: center;
+}
+
+/* Cart Actions */
+.cart-actions {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-actions button {
+  margin: 5px 0;
+}
+
+/* Orders Section */
+.orders-section {
+  margin-bottom: 20px;
+}
+
+.order-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.order-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cart-layout {
+    flex-direction: column;
+  }
+
+  .cart-left {
+    max-width: 100%; /* full width on small screens */
+  }
+}
